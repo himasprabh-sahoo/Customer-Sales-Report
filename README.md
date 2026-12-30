@@ -67,7 +67,7 @@ of net sales 161.3 M and 87.8 M respectively**.
 
 ## Thanks for Reading 💙
 
-Thank you for checking out my project! If it helped you, don't forget to drop a ⭐ to show your support.
+Thank you for checking out my project.
 
 
 ## Links 
